@@ -1,0 +1,86 @@
+{
+  "project_info": {
+    "project_number": "87700072871",
+    "project_id": "path2-5a856",
+    "storage_bucket": "path2-5a856.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:87700072871:android:c4eabdc543baf4f307ee82",
+        "android_client_info": {
+          "package_name": "com.example.myapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBrGe9DvTmeVxg7K737Ott_zguEvZhmqXA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:87700072871:android:28c4895ec3bbcac707ee82",
+        "android_client_info": {
+          "package_name": "com.example.path2"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBrGe9DvTmeVxg7K737Ott_zguEvZhmqXA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:87700072871:android:182e0910406fff4c07ee82",
+        "android_client_info": {
+          "package_name": "com.example.student_portal"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBrGe9DvTmeVxg7K737Ott_zguEvZhmqXA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:87700072871:android:68d2b6998ad6e74b07ee82",
+        "android_client_info": {
+          "package_name": "com.example.text_extractor"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBrGe9DvTmeVxg7K737Ott_zguEvZhmqXA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
